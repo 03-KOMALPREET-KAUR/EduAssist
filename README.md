@@ -2,7 +2,7 @@
 
 ### An AI-Powered RAG-Based Academic Learning Platform
 
-EduAssist is an interactive academic learning platform that combines Retrieval-Augmented Generation (RAG), visual learning techniques and intelligent question-answering to make educational content more accessible, engaging and easier to understand.
+EduAssist is an interactive academic learning platform that uses Retrieval-Augmented Generation (RAG) to make educational content more accessible, engaging and easier to understand.
 
 The platform enables students to explore structured lessons, understand concepts through visual explanations, assess their knowledge through quizzes and receive context-aware academic assistance.
 
@@ -12,12 +12,10 @@ The platform enables students to explore structured lessons, understand concepts
 
 - **RAG-Based Learning Assistant** — Retrieves relevant information from textbook-based knowledge sources to provide context-aware academic responses.
 - **Interactive Learning Modules** — Organises academic content into chapters and smaller learning sections.
-- **Visual Learning** — Uses illustrations, diagrams, comparisons and interactive graphics to explain complex concepts.
+- **Visual Learning** — Uses illustrations, diagrams, and interactive graphics to explain complex concepts.
 - **Simplified Explanations** — Presents academic concepts in an accessible and structured manner.
 - **Interactive Quizzes** — Helps students evaluate their understanding of individual chapters.
-- **Progress Tracking** — Allows learners to monitor their academic progress.
 - **Read-Aloud Support** — Supports learning through spoken explanations.
-- **Self-Paced Learning** — Enables students to explore academic content at their own pace.
 
 ---
 
@@ -30,7 +28,7 @@ The platform enables students to explore structured lessons, understand concepts
 | Class 7 | Science               |
 | Class 8 | Science               |
 
-The application contains learning routes for Classes 5–8. Content availability depends on the chapters prepared in the local knowledge base.
+The application contains learning routes for Classes 5–8. 
 
 ---
 
@@ -122,102 +120,6 @@ EduAssist/
 
 ---
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js and npm
-- Python
-- Git
-- Gemini API credentials for supported generation features
-- A locally prepared academic knowledge base
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/03-KOMALPREET-KAUR/EduAssist.git
-cd EduAssist
-```
-
-### 2. Install Frontend Dependencies
-
-```bash
-npm ci
-```
-
-### 3. Create a Python Virtual Environment
-
-For Windows PowerShell:
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-### 4. Install Python Dependencies
-
-```bash
-pip install -r rag/requirements.txt
-```
-
-### 5. Configure Environment Variables
-
-Create a `.env` file in the project root and configure the credentials required by the backend.
-
-```env
-GEMINI_API_KEY=your_api_key_here
-```
-
-Never commit actual API credentials to the repository.
-
-### 6. Prepare the Knowledge Base
-
-The public repository does not include textbook source documents,
-generated chapter datasets, cached lessons or precomputed vector indexes.
-
-Prepare the required academic documents locally, subject to applicable
-permissions, and use the ingestion, chunking, embedding and lesson
-generation scripts provided in the `rag/` directory.
-
-The complete learning functionality requires these local resources.
-
-### 7. Start the RAG Backend
-
-Start the Python API corresponding to the academic module being used.
-
-The backend provides subject-specific API scripts, including:
-
-- `api.py`
-- `api_class5_evs.py`
-- `api_class6_sst.py`
-- `api_class7.py`
-
-The required services must be running before accessing the learning
-assistant.
-
-### 8. Start the Frontend
-
-Open a separate terminal and run:
-
-```bash
-npm run dev
-```
-
-Open the application at:
-
-http://localhost:3000
-
----
-
-## Applications
-
-- AI-assisted academic learning
-- Interactive classroom education
-- Self-paced learning environments
-- Accessible educational technology
-- Curriculum-grounded question answering
-
----
 
 ## Future Enhancements
 
