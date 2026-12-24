@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900;1000&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #F7F3FF;
+  --foreground: #2B2150;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* EduAssist Learning Colour Palette */
+
+@theme {
+  --color-j-paper: #F7F3FF;
+  --color-j-page: #FFFFFF;
+  --color-j-ink: #2B2150;
+  --color-j-soft: #5E5679;
+  --color-j-line: #D9D0EB;
+
+  /* Teal */
+  --color-j-teal: #246675;
+  --color-j-teal-soft: #DCEEF7;
+
+  /* Rose */
+  --color-j-clay: #A63D5A;
+  --color-j-clay-soft: #FFE3EB;
+
+  /* Blue */
+  --color-j-ochre: #2F5E86;
+  --color-j-ochre-soft: #CFE6FA;
+
+  /* Green */
+  --color-j-sage: #35785C;
+  --color-j-sage-soft: #CDEFE0;
+
+  /* Purple */
+  --color-j-plum: #7050AF;
+  --color-j-plum-soft: #E9DFFF;
+}
+
+@theme inline {
+  --font-journal: var(--font-lexend);
+  --font-journal-mono: var(--font-plex-mono);
+}
+
+/* Shared Learning Interface */
+
+@layer components {
+
+  /* Gradient Background */
+
+  .journal-root {
+    min-height: 100vh;
+
+    background-color: #E9DFFF;
+
+    background-image:
+      radial-gradient(
+        rgba(89, 73, 145, 0.12) 1px,
+        transparent 1.3px
+      ),
+      linear-gradient(
+        135deg,
+        #DCEBFF 0%,
+        #E9DFFF 50%,
+        #D8F2E8 100%
+      );
+
+    background-size:
+      24px 24px,
+      100% 100%;
+
+    background-attachment: fixed;
+
+    color: var(--color-j-ink);
+
+    font-family:
+      var(--font-lexend),
+      system-ui,
+      sans-serif;
+  }
+
+  /* Learning Cards */
+
+  .journal-page {
+    background-color: var(--color-j-page);
+
+    border: 1.5px solid var(--color-j-line);
+
+    border-radius: 22px;
+
+    box-shadow:
+      0 2px 5px rgba(43, 33, 80, 0.04),
+      0 12px 30px -14px rgba(43, 33, 80, 0.20);
+  }
+
+  /* Decorative Journal Tape */
+
+  .journal-tape {
+    position: absolute;
+
+    top: -11px;
+    left: 28px;
+
+    width: 86px;
+    height: 22px;
+
+    border-radius: 2px;
+
+    background: rgba(180, 156, 255, 0.55);
+
+    transform: rotate(-4deg);
+  }
+}

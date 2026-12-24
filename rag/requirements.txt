@@ -1,0 +1,8 @@
+flask
+flask-cors
+python-dotenv
+google-genai
+faiss-cpu
+numpy
+sentence-transformers
+huggingface-hub

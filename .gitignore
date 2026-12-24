@@ -1,0 +1,91 @@
+# Node.js dependencies
+/node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+/coverage/
+
+# Next.js generated files
+/.next/
+/out/
+/build/
+
+# Environment variables and credentials
+.env*
+!.env.example
+*.pem
+*.key
+
+# Vercel
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Debug and log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+
+# Editor and local configuration
+.vscode/
+.idea/
+AGENTS.md
+CLAUDE.md
+
+# Local database and user information
+/.data/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local development backups
+**/*backup*
+*.before-*
+*.before-journal-ui
+*.class6-backup
+*.readability-backup
+*.class7-assistant-backup
+*.class7-metadata-backup
+
+# Local textbook source PDFs
+/data/learning/class6/sst/pdf/class6.pdf
+/data/learning/class8/science/pdf/science-class8.pdf
+/data/learning/class5/evs/pdf/
+# Disabled legacy authentication proxy
+proxy.ts.disabled.ts
+
+# Local RAG knowledge base
+/rag/documents/
+/rag/embeddings/
+/rag/chapter_cache/
+
+# Textbook source files
+*.pdf
+
+# Academic chapter content pending copyright review
+/data/learning/**/*.json
